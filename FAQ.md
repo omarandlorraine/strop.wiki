@@ -11,3 +11,8 @@ Other superoptimizers are usually brute-force, exhaustive searches. They are rea
 But this one does not use exhaustive search. It uses a random search. It takes a code sequence, maybe an empty one to start with, and randomly changes it in some way (maybe by inserting an instruction, or changing an instruction's operand, or deleting an instruction, or reordering instructions), and then seeing if this mutation brings the resulting program closer to being "correct".
 
 What it finds is usually the best possible sequence of instructions that computes a given function.
+
+### is it something that's ... useful?
+Yes. For reasons of linguistic detail it's hard to translate from high level languages to certain instruction sets. For an example, see [Why do C to Z80 compilers produce poor code?](https://retrocomputing.stackexchange.com/questions/6095/why-do-c-to-z80-compilers-produce-poor-code). Other examples include [low-end PICs](https://en.wikipedia.org/wiki/PIC_microcontrollers); later versions have needed to introduce new instructions specifically for compiling C.
+
+Strop completely side-steps this issue by not trying to translate anything.
